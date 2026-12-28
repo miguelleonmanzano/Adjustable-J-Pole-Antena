@@ -1,3 +1,5 @@
+> **Este proyecto se ha trasladado a [ANTENAS](https://github.com/miguelleonmanzano/ANTENAS/tree/main/Adjustable-J-Pole-Antena).** Las novedades se publican allí; esta copia se conserva como archivo.
+
 # ANTENA PCB PARA MESHTASTIC 868 MHz
 # PCB EN PRUEBAS 
 El presente proyecto se centra en el diseño y fabricación de una antena para Meshtastic en la frecuencia de 868 MHz (869,525 MHz exactamente) integrada directamente en una placa de circuito impreso (PCB). A diferencia de otros diseños estáticos, se propone una solución innovadora que permite la ajustabilidad física de los polos radiantes mediante la incorporación de bandas de cobre inicialmente no conectadas, que pueden unirse de forma selectiva a través de bandas de cobre o puntos de soldadura (opción menos recomendada). Este enfoque ofrece una forma práctica y económica de adaptar la longitud eléctrica de la antena sin necesidad de rediseñar la PCB o fabricar múltiples versiones del mismo circuito. Su tamaño permite su integración en un tubo de 30 mm de diámetro mínimo interior.
