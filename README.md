@@ -1,4 +1,4 @@
-> **Este proyecto se ha trasladado a [ANTENAS](https://github.com/miguelleonmanzano/ANTENAS/tree/main/Adjustable-J-Pole-Antena).** Las novedades se publican allí; esta copia se conserva como archivo.
+> **Este proyecto se ha trasladado a [ANTENAS](https://github.com/miguelleonmanzano/ANTENAS/tree/main/868-MHz/Adjustable-J-Pole-Antena).** Las novedades se publican allí; esta copia se conserva como archivo.
 
 # ANTENA PCB PARA MESHTASTIC 868 MHz
 # PCB EN PRUEBAS 
